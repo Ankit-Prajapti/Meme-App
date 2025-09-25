@@ -35,7 +35,7 @@ class Meme{
       spoiler: json["spoiler"], 
       author: json["author"], 
       ups: json["ups"], 
-      preview: json["preview"]);
+      preview: List<String>.from(json['preview']));
   }
 
 // convet the dart obj to json 
