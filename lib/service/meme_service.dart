@@ -14,6 +14,7 @@ class MemeService {
       final response = await http.get(url);
       if (response.statusCode == 200) {
         final data = jsonDecode(response.body);
+        // print('meme data length: $data');
         final memes = (data['memes']as List).map((meme) => Meme.fromJson(meme)).toList();
         return memes;
       }else{
